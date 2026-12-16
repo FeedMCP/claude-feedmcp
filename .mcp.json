@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "feedmcp": {
+      "type": "http",
+      "url": "https://api.feedmcp.com/mcp"
+    }
+  }
+}

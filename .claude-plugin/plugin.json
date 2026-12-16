@@ -1,0 +1,25 @@
+{
+  "name": "feedmcp",
+  "version": "1.0.0",
+  "description": "Live public social media, video transcript, creator rate-card & 4-platform ad library MCP plugin for Claude Code (21 platforms, 193 read-only endpoints).",
+  "author": {
+    "name": "FeedMCP",
+    "email": "support@feedmcp.com",
+    "url": "https://feedmcp.com"
+  },
+  "homepage": "https://feedmcp.com/mcp/?utm_source=claude_plugin",
+  "repository": "https://github.com/FeedMCP/claude-feedmcp",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-plugin",
+    "mcp",
+    "social-media",
+    "ad-library",
+    "youtube",
+    "tiktok",
+    "xiaohongshu",
+    "douyin"
+  ],
+  "mcpServers": "./.mcp.json"
+}

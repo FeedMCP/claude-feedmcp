@@ -1,0 +1,19 @@
+{
+  "name": "feedmcp-marketplace",
+  "owner": {
+    "name": "FeedMCP",
+    "email": "support@feedmcp.com"
+  },
+  "metadata": {
+    "description": "Official FeedMCP Claude Code plugin marketplace \u2014 live public social media, transcripts & ad library intelligence across 21 platforms.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "feedmcp",
+      "source": "./",
+      "description": "4-tool OAuth 2.1 MCP server & skills for YouTube, X, Instagram, TikTok, Reddit, LinkedIn, Meta/Google/LinkedIn/TikTok Ads, Xiaohongshu, Douyin & WeChat.",
+      "version": "1.0.0"
+    }
+  ]
+}
