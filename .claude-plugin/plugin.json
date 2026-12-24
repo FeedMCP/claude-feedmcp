@@ -1,7 +1,7 @@
 {
   "name": "feedmcp",
   "version": "1.0.0",
-  "description": "Live public social media, video transcript, creator rate-card & 4-platform ad library MCP plugin for Claude Code (21 platforms, 193 read-only endpoints).",
+  "description": "Live public social media, video transcript, creator rate-card & 4-platform ad library MCP plugin for Claude Code (21 platforms, 190+ read-only endpoints).",
   "author": {
     "name": "FeedMCP",
     "email": "support@feedmcp.com",

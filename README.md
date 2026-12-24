@@ -1,6 +1,6 @@
 # claude-feedmcp — Official FeedMCP Plugin for Claude Code
 
-> Connect Claude Code & Claude Desktop to **193 read-only social media, video transcript, creator marketing & 4-platform ad library endpoints** across 21 global and Chinese platforms using FeedMCP's 4-tool OAuth 2.1 MCP server (`https://api.feedmcp.com/mcp`).
+> Connect Claude Code & Claude Desktop to **190+ read-only social media, video transcript, creator marketing & 4-platform ad library endpoints** across 21 global and Chinese platforms using FeedMCP's 4-tool OAuth 2.1 MCP server (`https://api.feedmcp.com/mcp`).
 
 [![Website](https://img.shields.io/badge/Docs-feedmcp.com-2563eb)](https://feedmcp.com/mcp/?utm_source=claude_plugin)
 [![MCP](https://img.shields.io/badge/MCP-OAuth%202.1-111827)](https://github.com/FeedMCP/social-media-mcp)
